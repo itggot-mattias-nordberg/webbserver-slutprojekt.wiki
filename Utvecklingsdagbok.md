@@ -1,3 +1,13 @@
+### 2018-03-29
+#### Vad har jag gjort?
+Jag har fixat klart ER-diagram och sekvensdiagram och vyer för sidan.
+
+#### Vad var svårt? / Vad hade jag problem med?
+Det var svårt att förstå sig på sekvensdiagram men jag och Harry lyckedes tilsammans lista ut det. 
+
+#### Vad ska jag göra nästa gång?
+Filstruktur skall göras samt fortsätta på login och registrering.
+
 ### 2018-03-22
 #### Vad har jag gjort?
 Jag har nu fixat rätt vagnrant eftersom att den förra inte hade allt. Jag började koda och tog delar av ett login system från en tidigare uppgift. 
