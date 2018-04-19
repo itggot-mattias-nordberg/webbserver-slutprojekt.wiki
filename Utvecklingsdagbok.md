@@ -1,9 +1,16 @@
+### 2018-04-19
+#### Vad har jag gjort?
+Jag har haft ett sit-down-meeting med Zara och kommit fram till att jag måste jobba hemma för att hinna bli klar. Jag har fått login, registrering och vissa andra funktioner att fungera. Även lite css för att lättare se hur det ser ut la jag till.
+#### Vad var svårt? / Vad hade jag problem med?
+Det som tog mesta av tiden var att få "back" att ta bort session och redirecta till "/". Det tog nästan halva lektionen och allt som behövdes var att rensa sidans cache-minne.  
+#### Vad ska jag göra nästa gång?
+Nästa gång ska jag göra ett vännsystem att fungera. Det är det viktigaste. 
+
 ### 2018-04-12
 #### Vad har jag gjort?
 Jag har gjort en utförlig filstruktur och skickat in projektbeskrivningen. Login och registrering fungerar nu bra.
 #### Vad var svårt? / Vad hade jag problem med?
 Det som har varit svårt är att få sessions att fungera. Log out fungerar fortfarande inte eftersom att den inte vill ta bort session. 
-
 #### Vad ska jag göra nästa gång?
 Jag ska fixa så att man kan logga ut samt börja kolla på hur man ska posta saker inlägg. 
 
