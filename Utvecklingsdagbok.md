@@ -1,3 +1,11 @@
+### 2018-04-26
+#### Vad har jag gjort?
+Jag har fixat så att man kan göra en friendrequest.
+#### Vad var svårt? / Vad hade jag problem med?
+Det som tog i princip hela lektionen var att lyckas få databasen att lägga till requesten. I själva verket var det inte ett fel i koden utan ett synkroniseringsfel.    
+#### Vad ska jag göra nästa gång?
+Jag är inte på lektonen nästa gång men jag ska tills dess lösa så att man kan svara på en friendrequest samt att "add friend" försvinner om man är vänner.
+
 ### 2018-04-19
 #### Vad har jag gjort?
 Jag har haft ett sit-down-meeting med Zara och kommit fram till att jag måste jobba hemma för att hinna bli klar. Jag har fått login, registrering och vissa andra funktioner att fungera. Även lite css för att lättare se hur det ser ut la jag till.
